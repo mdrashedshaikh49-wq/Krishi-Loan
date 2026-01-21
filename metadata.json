@@ -1,0 +1,8 @@
+{
+  "name": "Krishi-Loan (কৃষি ঋণ)",
+  "description": "বাংলাদেশের প্রান্তিক কৃষকদের জন্য সহজ এবং সুরক্ষিত ক্ষুদ্র ঋণ প্রদানকারী প্ল্যাটফর্ম।",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
